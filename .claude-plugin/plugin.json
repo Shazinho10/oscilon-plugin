@@ -1,0 +1,9 @@
+{
+  "name": "oscilon",
+  "displayName": "Oscilon",
+  "version": "0.1.0",
+  "description": "Turns a script on any subject into Manim explainer animations, in a visual style you choose from rendered previews.",
+  "author": { "name": "Haider" },
+  "license": "MIT",
+  "keywords": ["manim", "animation", "explainer", "education", "video"]
+}
